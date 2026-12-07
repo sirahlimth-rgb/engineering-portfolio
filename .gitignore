@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+.env
+.env.*
+node_modules/
+.expo/
+dist/
+build/
+reports/
+*.db
+*.sqlite*
+.ipynb_checkpoints/
+scopus_2018_2023_AUTHORS_PARSED.csv

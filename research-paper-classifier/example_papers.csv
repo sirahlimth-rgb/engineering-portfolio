@@ -1,0 +1,46 @@
+title,abstract,keywords,source_title,author_1_name,subject_areas
+Network routing simulation,Synthetic example for Network routing.,['Network routing'],Example proceedings,,['Computer Science']
+Network routing measurement,Synthetic example for Network routing.,['Network routing'],Example proceedings,,['Computer Science']
+Network routing model,"Synthetic example for Network routing, Bridge vibration.","['Network routing', 'Bridge vibration']",Example proceedings,,"['Computer Science', 'Engineering']"
+Packet queues simulation,Synthetic example for Packet queues.,['Packet queues'],Example proceedings,,['Computer Science']
+Packet queues measurement,Synthetic example for Packet queues.,['Packet queues'],Example proceedings,,['Computer Science']
+Packet queues model,"Synthetic example for Packet queues, Sensor calibration.","['Packet queues', 'Sensor calibration']",Example proceedings,,"['Computer Science', 'Engineering']"
+Distributed computing simulation,Synthetic example for Distributed computing.,['Distributed computing'],Example proceedings,,['Computer Science']
+Distributed computing measurement,Synthetic example for Distributed computing.,['Distributed computing'],Example proceedings,,['Computer Science']
+Distributed computing model,"Synthetic example for Distributed computing, Signal sampling.","['Distributed computing', 'Signal sampling']",Example proceedings,,"['Computer Science', 'Engineering']"
+Cache design simulation,Synthetic example for Cache design.,['Cache design'],Example proceedings,,['Computer Science']
+Cache design measurement,Synthetic example for Cache design.,['Cache design'],Example proceedings,,['Computer Science']
+Cache design model,"Synthetic example for Cache design, Circuit design.","['Cache design', 'Circuit design']",Example proceedings,,"['Computer Science', 'Engineering']"
+Graph search simulation,Synthetic example for Graph search.,['Graph search'],Example proceedings,,['Computer Science']
+Graph search measurement,Synthetic example for Graph search.,['Graph search'],Example proceedings,,['Computer Science']
+Graph search model,"Synthetic example for Graph search, Motor control.","['Graph search', 'Motor control']",Example proceedings,,"['Computer Science', 'Engineering']"
+Bridge vibration simulation,Synthetic example for Bridge vibration.,['Bridge vibration'],Example proceedings,,['Engineering']
+Bridge vibration measurement,Synthetic example for Bridge vibration.,['Bridge vibration'],Example proceedings,,['Engineering']
+Bridge vibration model,"Synthetic example for Bridge vibration, Market demand.","['Bridge vibration', 'Market demand']",Example proceedings,,"['Engineering', 'Economics']"
+Sensor calibration simulation,Synthetic example for Sensor calibration.,['Sensor calibration'],Example proceedings,,['Engineering']
+Sensor calibration measurement,Synthetic example for Sensor calibration.,['Sensor calibration'],Example proceedings,,['Engineering']
+Sensor calibration model,"Synthetic example for Sensor calibration, Price elasticity.","['Sensor calibration', 'Price elasticity']",Example proceedings,,"['Engineering', 'Economics']"
+Signal sampling simulation,Synthetic example for Signal sampling.,['Signal sampling'],Example proceedings,,['Engineering']
+Signal sampling measurement,Synthetic example for Signal sampling.,['Signal sampling'],Example proceedings,,['Engineering']
+Signal sampling model,"Synthetic example for Signal sampling, Household spending.","['Signal sampling', 'Household spending']",Example proceedings,,"['Engineering', 'Economics']"
+Circuit design simulation,Synthetic example for Circuit design.,['Circuit design'],Example proceedings,,['Engineering']
+Circuit design measurement,Synthetic example for Circuit design.,['Circuit design'],Example proceedings,,['Engineering']
+Circuit design model,"Synthetic example for Circuit design, Trade flows.","['Circuit design', 'Trade flows']",Example proceedings,,"['Engineering', 'Economics']"
+Motor control simulation,Synthetic example for Motor control.,['Motor control'],Example proceedings,,['Engineering']
+Motor control measurement,Synthetic example for Motor control.,['Motor control'],Example proceedings,,['Engineering']
+Motor control model,"Synthetic example for Motor control, Labor markets.","['Motor control', 'Labor markets']",Example proceedings,,"['Engineering', 'Economics']"
+Market demand simulation,Synthetic example for Market demand.,['Market demand'],Example proceedings,,['Economics']
+Market demand measurement,Synthetic example for Market demand.,['Market demand'],Example proceedings,,['Economics']
+Market demand model,"Synthetic example for Market demand, Network routing.","['Market demand', 'Network routing']",Example proceedings,,"['Economics', 'Computer Science']"
+Price elasticity simulation,Synthetic example for Price elasticity.,['Price elasticity'],Example proceedings,,['Economics']
+Price elasticity measurement,Synthetic example for Price elasticity.,['Price elasticity'],Example proceedings,,['Economics']
+Price elasticity model,"Synthetic example for Price elasticity, Packet queues.","['Price elasticity', 'Packet queues']",Example proceedings,,"['Economics', 'Computer Science']"
+Household spending simulation,Synthetic example for Household spending.,['Household spending'],Example proceedings,,['Economics']
+Household spending measurement,Synthetic example for Household spending.,['Household spending'],Example proceedings,,['Economics']
+Household spending model,"Synthetic example for Household spending, Distributed computing.","['Household spending', 'Distributed computing']",Example proceedings,,"['Economics', 'Computer Science']"
+Trade flows simulation,Synthetic example for Trade flows.,['Trade flows'],Example proceedings,,['Economics']
+Trade flows measurement,Synthetic example for Trade flows.,['Trade flows'],Example proceedings,,['Economics']
+Trade flows model,"Synthetic example for Trade flows, Cache design.","['Trade flows', 'Cache design']",Example proceedings,,"['Economics', 'Computer Science']"
+Labor markets simulation,Synthetic example for Labor markets.,['Labor markets'],Example proceedings,,['Economics']
+Labor markets measurement,Synthetic example for Labor markets.,['Labor markets'],Example proceedings,,['Economics']
+Labor markets model,"Synthetic example for Labor markets, Graph search.","['Labor markets', 'Graph search']",Example proceedings,,"['Economics', 'Computer Science']"
