@@ -8,7 +8,7 @@ Software engineering and applied data projects from the Information and Communic
 | [Java trading engine](trading-engine/) | A separate object-oriented simulator. Follow a trading signal from the strategy factory through a portfolio update to the final report. |
 | [Dup Me](dup-me/) | A two-player piano memory game. See how the server keeps turns, timing and scores in sync over a local network. |
 | [Smart Exam Monitor](exam-monitor/) | A webcam prototype that estimates head pose and records face and gaze events for human review. |
-| [Research paper classification](research-paper-classifier/) | A multi-label text classifier with a Streamlit interface, subject-frequency charts and a runnable notebook with synthetic examples. |
+| [Research paper classification](research-paper-classifier/) | A multi-label text classifier with the original DeBERTa training notebook, a Streamlit interface and a runnable demo using synthetic papers. |
 
 ## Sample runs
 
