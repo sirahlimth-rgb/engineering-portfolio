@@ -1,6 +1,6 @@
 # Sira Limthanakhom | Engineering projects
 
-Software engineering and applied data projects from the Information and Communication Engineering program at Chulalongkorn University. Each folder contains source code and instructions for running or inspecting the project.
+Software engineering, applied data and UX/UI projects from the Information and Communication Engineering program at Chulalongkorn University. Each folder includes source code or a prototype, with notes on what to explore.
 
 | Project | What to look at |
 | --- | --- |
@@ -9,6 +9,7 @@ Software engineering and applied data projects from the Information and Communic
 | [Dup Me](dup-me/) | A two-player piano memory game. See how the server keeps turns, timing and scores in sync over a local network. |
 | [Smart Exam Monitor](exam-monitor/) | A webcam prototype that estimates head pose and records face and gaze events for human review. |
 | [Research paper classification](research-paper-classifier/) | A multi-label text classifier with the original DeBERTa training notebook, a Streamlit interface and a runnable demo using synthetic papers. |
+| [Chula Space](chula-space/) | A Figma prototype for finding and saving campus study spaces, with usability findings from three students. |
 
 ## Sample runs
 
